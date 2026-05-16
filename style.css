@@ -1,0 +1,64 @@
+body{
+    background-color: #EDF1D6;
+    text-align: center;
+}
+
+.heading{
+    background-color: #40513B;
+    padding: 10px;
+    color: #EDF1D6;
+}
+
+.sheading{
+    color: #40513B;
+    text-decoration: underline;
+}
+
+.card{
+    color: #609966;
+}
+
+.line{
+    color: #40513B;
+}
+
+ol{
+    list-style-position: inside;
+    padding-left: 0px;
+}
+ul{
+    list-style-position: inside;
+    padding-left: 0px;
+}
+.img{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    background-color: #40513B;
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 10px 10px 15px #609966;
+}
+
+.charimg{
+    display:flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.image{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    background-color:#40513B ;
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 10px 10px 15px #609966;
+}
+
+.character{
+    text-align: center;
+}
