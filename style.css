@@ -1,64 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body{
-    background-color: #EDF1D6;
-    text-align: center;
+    background-color: #0F172A;
 }
 
-.heading{
-    background-color: #40513B;
-    padding: 10px;
-    color: #EDF1D6;
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #0F172A;
+    align-items: center;
+    padding: 20px 40px;
 }
 
-.sheading{
-    color: #40513B;
-    text-decoration: underline;
+nav ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    font-weight: 600;
+    color: white;
+    font-size: 20px;
+}
+
+nav ul li:hover{
+    color: red;
+    cursor: pointer;
+}
+
+.logo{
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.logo span{
+    color: red;
+}
+
+input{
+    background-color: #0F172A;
+    color: white;
+    border: .5px solid lightgray;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px;
+}
+.sbut{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.sbut:hover{
+    background-color: darkred;
+    cursor: pointer;
+}
+
+.hero{
+    height: 65vh;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(Image2/Top.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.hero-text{
+    color: white;
+    width: 500px;
+}
+
+.hero-text h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p{
+    font-size: 20px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.explore-btn{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.explore-btn:hover{
+    background-color: darkred;
+}
+
+.card-head{
+    display: flex;
+    justify-content: space-between;
+}
+
+.viewbtn{
+    margin-right: 200px;
+    color: red;
+    border: none;
+    background-color: #0F172A;
+    font-size: 20px;
+}
+
+.viewbtn:hover{
+    color: darkred;
+    cursor: pointer;
+}
+
+h2{
+    color: white;
+    font-size: 35px;
+    margin: 20px;
+    margin-left: 250px;
+}
+.card-img{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.card img{
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
 }
 
 .card{
-    color: #609966;
+    border: 0.5px solid #1E293B;
+
 }
 
-.line{
-    color: #40513B;
+.name{
+    color: white;
+    font-size: 30px;
+    margin: 5px;
 }
 
-ol{
-    list-style-position: inside;
-    padding-left: 0px;
+.genre{
+    color: lightgray;
+    font-size: 20px;
+    margin-top: 20px;
+    margin: 5px;
 }
-ul{
-    list-style-position: inside;
-    padding-left: 0px;
-}
-.img{
-    width: 300px;
-    height: 400px;
-    object-fit: cover;
-    background-color: #40513B;
-    padding: 15px;
+
+.view{
+    color: red;
+    background-color: #0F172A;
+    border: 1px solid red;
+    padding: 10px;
     border-radius: 10px;
-    display: inline-block;
-    box-shadow: 10px 10px 15px #609966;
+    font-size: 20px;
 }
 
-.charimg{
-    display:flex;
-    gap: 20px;
+.view:hover{
+    background-color: darkred;
+    cursor: pointer;
+}
+
+.card-bottom{
+    display: flex;
+    justify-content: end;
+    margin: 15px;
+}
+
+.info{
+    display: flex;
+    background-color: #1E293B;
+    color: white;
     justify-content: center;
-    flex-wrap: wrap;
-    text-align: center;
-}
-.image{
-    width: 300px;
-    height: 400px;
-    object-fit: cover;
-    background-color:#40513B ;
-    padding: 15px;
-    border-radius: 10px;
-    display: inline-block;
-    box-shadow: 10px 10px 15px #609966;
+    gap: 400px;
+    align-items: center;
+    padding: 30px;
+    margin-top: 20px;
 }
 
-.character{
+.oo1 h4{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.oo1 span{
+    color: red;
+}
+.oo1 p{
+    color: lightgrey;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.oo2 h4{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.oo2 ul{
+    color: lightgray;
+    margin-top: 10px;
+    list-style: none;
+    font-size: 20px;
+}
+.oo2 ul li{
+    margin-top: 3px;
+}
+.oo2 ul li:hover{
+    color: darkred;
+    cursor: pointer;
+}
+
+.oo3 h4{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.oo3 ul{
+    color: lightgray;
+    margin-top: 10px;
+    list-style: none;
+    font-size: 20px;
+}
+.oo3 ul li{
+    margin-top: 3px;
+}
+.oo3 ul li:hover{
+    color: darkred;
+    cursor: pointer;
+}
+
+footer{
+    color: lightgray;
+    font-size: 20px;
     text-align: center;
+    margin: 10px;
 }
