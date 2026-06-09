@@ -18,7 +18,7 @@ nav{
 
 nav ul{
     display: flex;
-    gap: 50px;
+    gap: 30px;
     list-style: none;
     font-weight: 600;
     color: white;
@@ -31,6 +31,8 @@ nav ul li:hover{
 }
 
 .logo{
+    margin: 0;
+    pad: 0;
     color: white;
     font-size: 35px;
     font-weight: bold;
@@ -93,9 +95,10 @@ input{
     background-color: red;
     color: white;
     border: none;
-    padding: 12px 20px;
-    font-size: 20px;
+    padding: 10px 20px;
+    font-size: 14px;
     cursor: pointer;
+    border-radius: 7px;
 }
 
 .explore-btn:hover{
@@ -108,11 +111,11 @@ input{
 }
 
 .viewbtn{
-    margin-right: 200px;
+    margin-right: 100px;
     color: red;
     border: none;
     background-color: #0F172A;
-    font-size: 20px;
+    font-size: 15px;
 }
 
 .viewbtn:hover{
@@ -122,9 +125,9 @@ input{
 
 h2{
     color: white;
-    font-size: 35px;
+    font-size: 25px;
     margin: 20px;
-    margin-left: 250px;
+    margin-left: 86px;
 }
 .card-img{
     display: flex;
@@ -133,8 +136,8 @@ h2{
 }
 
 .card img{
-    width: 400px;
-    height: 300px;
+    width: 300px;
+    height: 200px;
     object-fit: cover;
 }
 
@@ -145,7 +148,7 @@ h2{
 
 .name{
     color: white;
-    font-size: 30px;
+    font-size: 20px;
     margin: 5px;
 }
 
@@ -162,7 +165,7 @@ h2{
     border: 1px solid red;
     padding: 10px;
     border-radius: 10px;
-    font-size: 20px;
+    font-size: 15px;
 }
 
 .view:hover{
@@ -183,13 +186,13 @@ h2{
     justify-content: center;
     gap: 400px;
     align-items: center;
-    padding: 30px;
+    padding: 20px;
     margin-top: 20px;
 }
 
 .oo1 h4{
     color: white;
-    font-size: 30px;
+    font-size: 25px;
     font-weight: bold;
 }
 .oo1 span{
@@ -198,19 +201,19 @@ h2{
 .oo1 p{
     color: lightgrey;
     margin-top: 10px;
-    font-size: 20px;
+    font-size: 15px;
 }
 
 .oo2 h4{
     color: white;
-    font-size: 30px;
+    font-size: 25px;
     font-weight: bold;
 }
 .oo2 ul{
     color: lightgray;
     margin-top: 10px;
     list-style: none;
-    font-size: 20px;
+    font-size: 15px;
 }
 .oo2 ul li{
     margin-top: 3px;
@@ -222,14 +225,14 @@ h2{
 
 .oo3 h4{
     color: white;
-    font-size: 30px;
+    font-size: 25px;
     font-weight: bold;
 }
 .oo3 ul{
     color: lightgray;
     margin-top: 10px;
     list-style: none;
-    font-size: 20px;
+    font-size: 15px;
 }
 .oo3 ul li{
     margin-top: 3px;
@@ -241,7 +244,7 @@ h2{
 
 footer{
     color: lightgray;
-    font-size: 20px;
+    font-size: 10px;
     text-align: center;
     margin: 10px;
 }
